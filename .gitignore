@@ -1,0 +1,5 @@
+# 不同步裝置特定設定
+claude/settings.local.json
+
+# macOS
+.DS_Store
