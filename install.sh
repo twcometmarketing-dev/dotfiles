@@ -34,8 +34,14 @@ link "$DOTFILES_DIR/claude/statusline-command.sh" ~/.claude/statusline-command.s
 chmod +x ~/.claude/statusline-command.sh
 
 echo ""
+echo "🔧 設定 Zsh..."
+link "$DOTFILES_DIR/zsh/.zshrc"   ~/.zshrc
+link "$DOTFILES_DIR/zsh/.zprofile" ~/.zprofile
+
+echo ""
 echo "✅ 安裝完成！"
 echo ""
 echo "提醒："
 echo "  - settings.local.json（權限白名單）不在 repo 裡，需各裝置自行設定"
 echo "  - 修改設定後記得 git commit & push"
+echo "  - 新裝置 source ~/.zshrc 或重開 terminal 讓 zsh 設定生效"
